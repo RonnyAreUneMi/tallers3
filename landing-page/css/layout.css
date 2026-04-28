@@ -1,0 +1,332 @@
+#header-principal {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-borde);
+  z-index: var(--z-elevado);
+  padding: var(--espaciado) 0;
+}
+
+.header-interior {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--espaciado);
+}
+
+.logo {
+  font-family: var(--fuente-encabezado);
+  font-size: var(--tamano-texto-xl);
+  font-weight: var(--peso-extrabold);
+  color: var(--color-primario);
+}
+
+.logo span {
+  color: var(--color-secundario);
+}
+
+nav ul {
+  display: flex;
+  gap: var(--espaciado-sm);
+  flex-wrap: wrap;
+}
+
+.hero {
+  padding: var(--espaciado-2xl) 0;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-lg);
+  align-items: center;
+  text-align: center;
+}
+
+.hero-contenido {
+  max-width: 560px;
+}
+
+.hero-titulo {
+  font-size: var(--tamano-texto-2xl);
+  font-weight: var(--peso-extrabold);
+  margin-bottom: var(--espaciado);
+  line-height: 1.15;
+}
+
+.hero-titulo .resaltado {
+  background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-descripcion {
+  font-size: var(--tamano-texto-base);
+  color: var(--color-texto-secundario);
+  margin-bottom: var(--espaciado-lg);
+  line-height: var(--interlineado-normal);
+}
+
+.hero-acciones {
+  display: flex;
+  gap: var(--espaciado);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero-visual {
+  position: relative;
+  max-width: 400px;
+  width: 100%;
+}
+
+.hero-imagen-wrapper {
+  background: linear-gradient(135deg, var(--color-primario-light), var(--color-secundario-light));
+  border-radius: var(--borde-radio-xl);
+  padding: var(--espaciado-lg);
+  animation: float 4s ease-in-out infinite;
+}
+
+.hero-imagen-wrapper img {
+  border-radius: var(--borde-radio-lg);
+}
+
+.hero-stat {
+  position: absolute;
+  background: var(--color-superficie);
+  padding: var(--espaciado-sm) var(--espaciado);
+  border-radius: var(--borde-radio-lg);
+  box-shadow: var(--sombra-md);
+  font-weight: var(--peso-semibold);
+  font-size: var(--tamano-texto-sm);
+}
+
+.hero-stat-1 {
+  bottom: -10px;
+  left: -10px;
+}
+
+.hero-stat-2 {
+  top: -10px;
+  right: -10px;
+}
+
+.hero-stat .stat-valor {
+  color: var(--color-primario);
+  font-size: var(--tamano-texto-lg);
+  display: block;
+}
+
+.seccion-features {
+  padding: var(--espaciado-2xl) 0;
+  background: var(--color-superficie-alt);
+}
+
+.seccion-titulo {
+  text-align: center;
+  margin-bottom: var(--espaciado-xs);
+  font-size: var(--tamano-texto-xl);
+  font-weight: var(--peso-extrabold);
+}
+
+.seccion-subtitulo {
+  text-align: center;
+  color: var(--color-texto-secundario);
+  margin-bottom: var(--espaciado-xl);
+  max-width: var(--ancho-estrecho);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.features-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-md);
+}
+
+.feature-card h3 {
+  font-size: var(--tamano-texto-lg);
+  font-weight: var(--peso-bold);
+  margin-bottom: var(--espaciado-sm);
+}
+
+.feature-card p {
+  color: var(--color-texto-secundario);
+  font-size: var(--tamano-texto-sm);
+}
+
+#seccion-contacto {
+  padding: var(--espaciado-2xl) 0;
+}
+
+.cta-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-lg);
+  align-items: center;
+}
+
+.cta-info {
+  text-align: center;
+  max-width: 480px;
+}
+
+.cta-info h2 {
+  font-size: var(--tamano-texto-xl);
+  font-weight: var(--peso-extrabold);
+  margin-bottom: var(--espaciado);
+}
+
+.cta-info p {
+  color: var(--color-texto-secundario);
+  margin-bottom: var(--espaciado);
+}
+
+.cta-beneficios {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-sm);
+}
+
+.cta-beneficio {
+  display: flex;
+  align-items: center;
+  gap: var(--espaciado-sm);
+  font-size: var(--tamano-texto-sm);
+  color: var(--color-texto-secundario);
+}
+
+.cta-beneficio .check {
+  color: var(--color-exito);
+  font-weight: var(--peso-bold);
+}
+
+.form-card {
+  width: 100%;
+  max-width: 480px;
+}
+
+footer {
+  background: var(--color-texto);
+  color: var(--color-texto-invertido);
+  padding: var(--espaciado-lg) 0;
+  text-align: center;
+}
+
+.footer-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado);
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: var(--espaciado);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: var(--tamano-texto-sm);
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-copy {
+  font-size: var(--tamano-texto-sm);
+  opacity: 0.6;
+}
+
+@media (min-width: 768px) {
+  .contenedor {
+    padding: 0 var(--espaciado-lg);
+  }
+
+  .hero {
+    padding: var(--espaciado-3xl) 0;
+  }
+
+  .hero-grid {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .hero-contenido {
+    flex: 1;
+  }
+
+  .hero-visual {
+    flex: 1;
+  }
+
+  .hero-acciones {
+    justify-content: flex-start;
+  }
+
+  .hero-titulo {
+    font-size: var(--tamano-texto-3xl);
+  }
+
+  .hero-descripcion {
+    font-size: var(--tamano-texto-lg);
+  }
+
+  .features-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .features-grid .card {
+    flex: 1 1 calc(50% - var(--espaciado-md));
+    min-width: 260px;
+  }
+
+  .seccion-titulo {
+    font-size: var(--tamano-texto-2xl);
+  }
+
+  .cta-grid {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .cta-info {
+    text-align: left;
+    flex: 1;
+  }
+
+  .form-card {
+    flex: 1;
+  }
+
+  .footer-grid {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-titulo {
+    font-size: var(--tamano-texto-4xl);
+  }
+
+  .features-grid .card {
+    flex: 1 1 calc(25% - var(--espaciado-md));
+  }
+
+  .seccion-titulo {
+    font-size: var(--tamano-texto-3xl);
+  }
+
+  .cta-info h2 {
+    font-size: var(--tamano-texto-2xl);
+  }
+}
